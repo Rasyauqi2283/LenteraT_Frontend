@@ -1,0 +1,32 @@
+name: Frontend CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  lint-and-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: HTML Lint (admin/*.html)
+        uses: TheDoctor0/HTMLLint@v2
+        with:
+          path: admin
+          extensions: "html"
+
+      - name: Link Checker (README + HTML)
+        uses: lycheeverse/lychee-action@v1.11.0
+        with:
+          args: --verbose --no-progress "./**/*.md" "./admin/**/*.html"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+
