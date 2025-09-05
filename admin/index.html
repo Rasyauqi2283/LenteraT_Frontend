@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Lentera Travel - Admin Dashboard" />
+    <meta name="theme-color" content="#0f172a" />
+    <title>Lentera Admin</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar" aria-label="Sidebar Navigation">
+        <div class="brand">
+          <i data-feather="aperture" aria-hidden="true"></i>
+          <span class="brand-text">Lentera Admin</span>
+        </div>
+
+        <nav class="menu" role="navigation">
+          <a href="#" class="menu-item active" title="Dashboard">
+            <i data-feather="home" aria-hidden="true"></i>
+            <span class="label">Dashboard</span>
+          </a>
+          <a href="#" class="menu-item" title="Pemesanan">
+            <i data-feather="book-open" aria-hidden="true"></i>
+            <span class="label">Pemesanan</span>
+          </a>
+          <a href="#" class="menu-item" title="Pelanggan">
+            <i data-feather="users" aria-hidden="true"></i>
+            <span class="label">Pelanggan</span>
+          </a>
+          <a href="#" class="menu-item" title="Paket Wisata">
+            <i data-feather="briefcase" aria-hidden="true"></i>
+            <span class="label">Paket Wisata</span>
+          </a>
+          <a href="#" class="menu-item" title="Keuangan">
+            <i data-feather="credit-card" aria-hidden="true"></i>
+            <span class="label">Keuangan</span>
+          </a>
+          <a href="#" class="menu-item" title="Laporan">
+            <i data-feather="bar-chart-2" aria-hidden="true"></i>
+            <span class="label">Laporan</span>
+          </a>
+          <div class="menu-sep" role="separator"></div>
+          <a href="#" class="menu-item" title="Pengaturan">
+            <i data-feather="settings" aria-hidden="true"></i>
+            <span class="label">Pengaturan</span>
+          </a>
+          <a href="#" class="menu-item" title="Bantuan">
+            <i data-feather="life-buoy" aria-hidden="true"></i>
+            <span class="label">Bantuan</span>
+          </a>
+        </nav>
+      </aside>
+
+      <main class="main" id="mainContent">
+        <header class="topbar">
+          <button id="sidebarToggle" class="toggle-button" aria-label="Buka/Tutup sidebar" aria-expanded="true">
+            <i data-feather="menu" aria-hidden="true"></i>
+          </button>
+          <div class="topbar-title">Dashboard</div>
+          <div class="topbar-actions">
+            <button class="icon-button" aria-label="Notifikasi"><i data-feather="bell" aria-hidden="true"></i></button>
+            <button class="icon-button" aria-label="Profil"><i data-feather="user" aria-hidden="true"></i></button>
+          </div>
+        </header>
+
+        <section class="content">
+          <div class="cards">
+            <article class="card">
+              <div class="card-icon"><i data-feather="shopping-bag" aria-hidden="true"></i></div>
+              <div class="card-body">
+                <h3 class="card-title">Total Pemesanan</h3>
+                <p class="card-value">1.284</p>
+                <p class="card-sub">+12% dari minggu lalu</p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-icon"><i data-feather="users" aria-hidden="true"></i></div>
+              <div class="card-body">
+                <h3 class="card-title">Pelanggan Aktif</h3>
+                <p class="card-value">3.572</p>
+                <p class="card-sub">+4% dari minggu lalu</p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-icon"><i data-feather="map" aria-hidden="true"></i></div>
+              <div class="card-body">
+                <h3 class="card-title">Paket Wisata</h3>
+                <p class="card-value">128</p>
+                <p class="card-sub">+3 paket baru</p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-icon"><i data-feather="credit-card" aria-hidden="true"></i></div>
+              <div class="card-body">
+                <h3 class="card-title">Pendapatan</h3>
+                <p class="card-value">Rp 248.500.000</p>
+                <p class="card-sub">+8% dari minggu lalu</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="panel">
+            <h3 class="panel-title">Aktivitas Terbaru</h3>
+            <ul class="activity">
+              <li><span class="dot"></span> Pemesanan baru oleh <strong>Dewi</strong> ke Labuan Bajo</li>
+              <li><span class="dot"></span> Pembayaran terkonfirmasi untuk <strong>Rizky</strong></li>
+              <li><span class="dot"></span> Paket wisata baru: <strong>Explore Bromo</strong></li>
+            </ul>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script defer src="https://unpkg.com/feather-icons"></script>
+    <script defer src="./app.js"></script>
+  </body>
+  </html>
+
+
